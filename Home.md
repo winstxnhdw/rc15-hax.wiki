@@ -3,60 +3,64 @@ Welcome to the `rc15-hax` wiki!
 
 ## Features
 
-### NoCameraShake
+### Abilities
+
+#### NoCameraShake
 
 Disable all camera shake.
 
-### NoClip
+#### NoClip
 
 Move anywhere and go through walls.
 
-### Dimensional Rift
+#### Dimensional Rift
 
 Couldn't think about a better name but it's essentially the same as Yoru's and Wraith's ability of the same name. On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
 
-### RectifyOrientation
+#### RectifyOrientation
 
 Instantly rectify your machine's orientation.
 
-### FakeCrosshair
+#### FakeCrosshair
 
 A fake crosshair. Useful when using Plasma Cannons.
 
-### AerofoilMod
+### Mods
+
+#### AerofoilMod
 
 - Remove the mass of the aerofoil
 - Increased max carrying mass
 
-### JetMod
+#### JetMod
 
 - Increases the force production of the jet.
 
-### RotorMod
+#### RotorMod
 
 - Remove drift acceleration
 - Increased max carrying mass.
 
-### WheelMod
+#### WheelMod
 
 - Increased RPM
 - Increased ground friction
 - Larger steering angle
 - Improved braking capabilities
 
-### WeaponMod
+#### WeaponMod
 
 - Removed inaccuracy
 - Removed recoil
 - No aim delay
 - 360° ROM
 
-### ProjectileMod
+#### ProjectileMod
 
 - Improved projectile speed
 - Improved projectile range
 
-### PlasmaMod
+#### PlasmaMod
 
 - Use up to 12 plasma cannons at once
 - Improved projectile speed
