@@ -65,10 +65,10 @@ A fake crosshair. Useful when using Plasma Cannons.
 ## Binds
 
 - `Backquote` to toggle the console
-- `Backslash` to [RectifyOrientation](###RectifyOrientation)
-- `F9` to toggle [NoClip](###NoClip)
-- `F10` to toggle [Dimensional Rift](###Dimensional-Rift)
-- `F11` to toggle [FakeCrosshair](###FakeCrosshair)
+- `Backslash` to [RectifyOrientation](#RectifyOrientation)
+- `F9` to toggle [NoClip](#NoClip)
+- `F10` to toggle [Dimensional Rift](#Dimensional-Rift)
+- `F11` to toggle [FakeCrosshair](#FakeCrosshair)
 - `Del` to clear the console
 - `Pause` to pause all cheats
 - `End` to unload the cheat permanently
