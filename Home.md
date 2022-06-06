@@ -28,11 +28,10 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 ## Mods
 
-Mods are features that are applied constantly, and can be modified in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs).
+Mods are features that are applied constantly and can be modified in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs).
 
 ### AerofoilMod
 
-- Remove the mass of the aerofoil
 - Increased max carrying mass
 
 ### JetMod
