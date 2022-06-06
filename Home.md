@@ -14,6 +14,10 @@ Move anywhere and go through walls.
 
 Couldn't think about a better name but it's essentially the same as Yoru's and Wraith's ability of the same name. On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
 
+### PlayerESP
+
+A box that reveals every player's position.
+
 ### RectifyOrientation
 
 Instantly rectify your machine's orientation.
