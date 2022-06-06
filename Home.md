@@ -1,0 +1,74 @@
+# rc15-hax
+Welcome to the `rc15-hax` wiki!
+
+## Features
+
+### NoCameraShake
+
+Disable all camera shake.
+
+### NoClip
+
+Move anywhere and go through walls.
+
+### Dimensional Rift
+
+Couldn't think about a better name but it's essentially the same as Yoru's and Wraith's ability of the same name. On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, and no one can see you. On deactivation, your real body teleports to your phantom's position.
+
+### RectifyOrientation
+
+Instantly rectify your machine's orientation.
+
+### FakeCrosshair
+
+A fake crosshair. Useful when using Plasma Cannons.
+
+### AerofoilMod
+
+- Remove the mass of the aerofoil
+- Increased max carrying mass
+
+### JetMod
+
+- Increases the force production of the jet.
+
+### RotorMod
+
+- Remove drift acceleration
+- Increased max carrying mass.
+
+### WheelMod
+
+- Increased RPM
+- Increased ground friction
+- Larger steering angle
+- Improved braking capabilities
+
+### WeaponMod
+
+- Removed inaccuracy
+- Removed recoil
+- No aim delay
+- 360° ROM
+
+### ProjectileMod
+
+- Improved projectile speed
+- Improved projectile range
+
+### PlasmaMod
+
+- Use up to 12 plasma cannons at once
+- Improved projectile speed
+- Improved projectile range
+
+## Binds
+
+- `Backquote` to toggle the console
+- `Backslash` to [RectifyOrientation](###RectifyOrientation)
+- `F9` to toggle [NoClip](###NoClip)
+- `F10` to toggle [Dimensional Rift](###Dimensional-Rift)
+- `F11` to toggle [FakeCrosshair](###FakeCrosshair)
+- `Del` to clear the console
+- `Pause` to pause all cheats
+- `End` to unload the cheat permanently
