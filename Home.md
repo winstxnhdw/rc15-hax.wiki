@@ -1,80 +1,81 @@
-# rc15-hax wiki
-Welcome to the `rc15-hax` wiki!
-
-## Features
+# Features
 
 Features consist of abilities and mods.
 
-### Abilities
+## Abilities
 
 Abilities are usually toggleable features.
 
-#### NoCameraShake
+### NoCameraShake
 
 Disable all camera shake.
 
-#### NoClip
+### NoClip
 
 Move anywhere and go through walls.
 
-#### Dimensional Rift
+### Dimensional Rift
 
 Couldn't think about a better name but it's essentially the same as Yoru's and Wraith's ability of the same name. On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
 
-#### RectifyOrientation
+### RectifyOrientation
 
 Instantly rectify your machine's orientation.
 
-#### FakeCrosshair
+### FakeCrosshair
 
 A fake crosshair. Useful when using Plasma Cannons.
 
-### Mods
+## Mods
 
 Mods are features that are applied constantly, and can be modified in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs).
 
-#### AerofoilMod
+### AerofoilMod
 
 - Remove the mass of the aerofoil
 - Increased max carrying mass
 
-#### JetMod
+### JetMod
 
 - Increases the force production of the jet.
 
-#### RotorMod
+### RotorMod
 
 - Remove drift acceleration
 - Increased max carrying mass.
 
-#### WheelMod
+### WheelMod
 
 - Increased RPM
 - Increased ground friction
 - Larger steering angle
 - Improved braking capabilities
 
-#### WeaponMod
+### WeaponMod
 
 - Removed inaccuracy
 - Removed recoil
 - No aim delay
 - 360° ROM
 
-#### ProjectileMod
+### ProjectileMod
 
 - Improved projectile speed
 - Improved projectile range
 
-#### PlasmaMod
+### PlasmaMod
 
 - Use up to 12 plasma cannons at once
 - Improved projectile speed
 - Improved projectile range
 
-## Binds
+# Console
 
-- `Backquote` to toggle the console
+A console is available to developers for debugging purposes.
+
+# Binds
+
+- `Backquote` to toggle the [console](#Console)
 - `Backslash` to [RectifyOrientation](#RectifyOrientation)
 - `F9` to toggle [NoClip](#NoClip)
 - `F10` to toggle [Dimensional Rift](#Dimensional-Rift)
