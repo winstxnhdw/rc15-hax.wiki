@@ -1,4 +1,4 @@
-# rc15-hax
+# rc15-hax wiki
 Welcome to the `rc15-hax` wiki!
 
 ## Features
