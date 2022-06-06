@@ -6,10 +6,6 @@ Features consist of abilities and mods.
 
 Abilities are usually toggleable features.
 
-### NoCameraShake
-
-Disable all camera shake.
-
 ### NoClip
 
 Move anywhere and go through walls.
@@ -29,6 +25,14 @@ A fake crosshair. Useful when using Plasma Cannons.
 ## Mods
 
 Mods are features that are applied constantly and can be modified in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs).
+
+### NoFog
+
+Removes the infamous fog.
+
+### NoCameraShake
+
+Disable all camera shake.
 
 ### AerofoilMod
 
