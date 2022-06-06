@@ -28,11 +28,11 @@ Mods are features that are applied constantly and can be modified in [HaxSetting
 
 ### NoFog
 
-Removes the infamous fog.
+- Removes the infamous fog.
 
 ### NoCameraShake
 
-Disable all camera shake.
+- Disable all camera shake.
 
 ### AerofoilMod
 
