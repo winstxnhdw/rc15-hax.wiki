@@ -4,8 +4,6 @@ Features consist of abilities and mods.
 
 ## Abilities
 
-Abilities are usually toggleable features.
-
 ### NoClip
 
 Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
@@ -27,8 +25,6 @@ Instantly rectify your machine's orientation.
 A fake crosshair. Useful when using Plasma Cannons.
 
 ## Mods
-
-Mods are features that are applied constantly and can be modified in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs).
 
 ### NoFog
 
@@ -90,3 +86,7 @@ A console is available to developers for debugging purposes.
 - `Del` to clear the console
 - `Pause` to pause all cheats
 - `End` to unload the cheat permanently
+
+# Settings
+
+Parameters can be adjusted in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs).
