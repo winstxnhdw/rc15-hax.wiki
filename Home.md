@@ -8,7 +8,7 @@ Abilities are usually toggleable features.
 
 ### NoClip
 
-Move anywhere and go through walls.
+Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
 
 ### Dimensional Rift
 
