@@ -52,6 +52,12 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Larger steering angle
 - Improved braking capabilities
 
+### LegMod
+
+- Remove leg mass
+- Improved walking speed
+- Improved turning speed
+
 ### WeaponMod
 
 - Removed inaccuracy
@@ -69,6 +75,11 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Use up to 12 plasma cannons at once
 - Improved projectile speed
 - Improved projectile range
+
+### RailMod
+
+- Remove reload delay
+- Remove fire delay
 
 # Console
 
