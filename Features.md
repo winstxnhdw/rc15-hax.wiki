@@ -102,4 +102,8 @@ A console is available to developers for debugging purposes. Type `help` in the 
 
 # Settings
 
-Parameters can be adjusted in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs).
+Parameters can be adjusted in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Static/HaxSettings.cs) but you will have to re-build the code with the `--dev` flag.
+
+```bash
+launch.sh --dev
+```
