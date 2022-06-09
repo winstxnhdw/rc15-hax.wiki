@@ -1,5 +1,3 @@
-# Features
-
 Features consist of abilities and mods.
 
 ## Abilities
