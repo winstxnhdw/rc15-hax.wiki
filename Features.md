@@ -30,7 +30,7 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 ### NoFog
 
-- Removes the infamous fog.
+- Removes the infamous fog and increases the view distance.
 
 ### NoCameraShake
 
