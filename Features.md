@@ -4,7 +4,7 @@ Features consist of abilities and mods.
 
 ### Aimbot
 
-It's aimbot.
+Snaps the crosshair to the closest player's centre of mass on screen.
 
 ### NoClip
 
