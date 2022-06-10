@@ -103,11 +103,11 @@ A console is available to developers for debugging purposes. Type `help` in the 
 # Binds
 
 - `Backquote` to toggle the [console](#Console)
-- `Backslash` to [RectifyOrientation](#RectifyOrientation)
+- `Backslash` to trigger [RectifyOrientation](#RectifyOrientation)
 - `F9` to toggle [NoClip](#NoClip)
 - `F10` to toggle [Phantom](#Phantom)
 - `F11` to toggle [FakeCrosshair](#FakeCrosshair)
-- `Ctrl` hold to trigger [aimbot](#Aimbot)
+- `Ctrl` hold to trigger [Aimbot](#Aimbot)
 - `Pause` to pause all cheats
 - `End` to unload the cheat permanently
 
