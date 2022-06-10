@@ -107,7 +107,7 @@ A console is available to developers for debugging purposes. Type `help` in the 
 - `F9` to toggle [NoClip](#NoClip)
 - `F10` to toggle [Dimensional Rift](#Dimensional-Rift)
 - `F11` to toggle [FakeCrosshair](#FakeCrosshair)
-- `Alt` hold to trigger aimbot
+- `Ctrl` hold to trigger aimbot
 - `Pause` to pause all cheats
 - `End` to unload the cheat permanently
 
