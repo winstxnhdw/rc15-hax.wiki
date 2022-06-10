@@ -43,7 +43,7 @@ A fake crosshair. Useful when using Plasma Cannons.
 ### RoofSpawn
 
 - Spawn on top of the roof when you enter a match, out of sight from everyone
-- The bots won't aggro you
+- The bots are unable to detect you when you are on the roof
 
 ### AerofoilMod
 
