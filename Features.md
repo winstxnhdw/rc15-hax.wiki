@@ -10,6 +10,10 @@ Snaps the crosshair to the closest player's centre of mass on screen.
 
 Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
 
+<div align="center">
+    <img src="resources/noclip.gif" />
+</div>
+
 ### Dimensional Rift
 
 Couldn't think of a better name but it's essentially the same as Yoru's and Wraith's ability of the same name. On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
