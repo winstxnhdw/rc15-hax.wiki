@@ -10,13 +10,13 @@ Snaps the crosshair to the closest player's centre of mass on screen.
 
 Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
 
-<div align="center">
-    <img src="resources/noclip.gif" />
-</div>
+![NoClip](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/noclip.gif)
 
 ### Dimensional Rift
 
 Couldn't think of a better name but it's essentially the same as Yoru's and Wraith's ability of the same name. On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
+
+![Dimensional Rift](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/dimensional_rift.gif)
 
 ### PlayerESP
 
@@ -88,6 +88,8 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 - Remove reload delay
 - Remove fire delay
+
+![Rail Cannon Mod](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/showcase.gif)
 
 # Console
 
