@@ -16,7 +16,7 @@ Move anywhere and phase through walls. Non-kinematic rigid bodies will still det
 
 On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
 
-![Phantom](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/Phantom.gif)
+![Phantom](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/phantom.gif)
 
 ### PlayerESP
 
