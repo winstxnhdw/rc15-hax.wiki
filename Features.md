@@ -102,7 +102,7 @@ A console is available to developers for debugging purposes. Type `help` in the 
 
 # Binds
 
-- `Backquote` to toggle the [console](#Console)
+- `Backquote` to toggle the [Console](#Console)
 - `Backslash` to trigger [RectifyOrientation](#RectifyOrientation)
 - `F9` to toggle [NoClip](#NoClip)
 - `F10` to toggle [Phantom](#Phantom)
