@@ -34,15 +34,16 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 ### NoFog
 
-- Removes the infamous fog and increases the view distance.
+- Removes the infamous fog and increases the view distance
 
 ### NoCameraShake
 
-- Disable all camera shake.
+- Disable all camera shake
 
 ### RoofSpawn
 
-Spawn on top of the roof when you enter a match; out of sight from everyone, including the bots.
+- Spawn on top of the roof when you enter a match, out of sight from everyone
+- The bots won't aggro you
 
 ### AerofoilMod
 
@@ -50,7 +51,7 @@ Spawn on top of the roof when you enter a match; out of sight from everyone, inc
 
 ### JetMod
 
-- Increases the force production of the jet.
+- Increases the force production of the jet
 
 ### RotorMod
 
