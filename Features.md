@@ -40,6 +40,10 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 - Disable all camera shake.
 
+### RoofSpawn
+
+Spawn on top of the roof when you enter a match; out of sight from everyone, including the bots.
+
 ### AerofoilMod
 
 - Increased max carrying mass
