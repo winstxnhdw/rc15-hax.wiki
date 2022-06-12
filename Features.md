@@ -4,6 +4,8 @@ Features consist of abilities and mods.
 
 ### Aimbot
 
+![Aimbot](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/aimbot.gif)
+
 Snaps the crosshair to the closest player's centre of mass on screen.
 
 ### NoClip
@@ -82,6 +84,12 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 - Improved projectile speed
 - Improved projectile range
+
+### SMGMod
+
+![SMG Mod](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/smgmod.gif)
+
+- Shoot all SMGs at once
 
 ### PlasmaMod
 
