@@ -32,6 +32,8 @@ Instantly rectify your machine's orientation.
 
 A fake crosshair. Useful when using Plasma Cannons.
 
+![Fake Crosshair](resources/fakecrosshair.gif)
+
 ## Mods
 
 ### NoFog
