@@ -87,13 +87,13 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 ### SMGMod
 
-- Shoot all SMGs at once
+- Shoot all six SMGs at once
 
 ![SMG Mod](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/smgmod.gif)
 
 ### PlasmaMod
 
-- Use up to 12 plasma cannons at once
+- Use up to twelve plasma cannons at once
 - Improved projectile speed
 - Improved projectile range
 
