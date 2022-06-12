@@ -6,19 +6,19 @@ Features consist of abilities and mods.
 
 Snaps the crosshair to the closest player's centre of mass on screen.
 
-![Aimbot](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/aimbot.gif)
+![Aimbot](resources/aimbot.gif)
 
 ### NoClip
 
 Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
 
-![NoClip](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/noclip.gif)
+![NoClip](resources/noclip.gif)
 
 ### Phantom
 
 On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
 
-![Phantom](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/phantom.gif)
+![Phantom](resources/phantom.gif)
 
 ### PlayerESP
 
@@ -89,7 +89,7 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 - Shoot all six SMGs at once
 
-![SMG Mod](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/smgmod.gif)
+![SMG Mod](resources/smgmod.gif)
 
 ### PlasmaMod
 
@@ -102,7 +102,7 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Remove reload delay
 - Remove fire delay
 
-![Rail Cannon Mod](https://github.com/winstxnhdw/rc15-hax/blob/master/resources/showcase.gif)
+![Rail Cannon Mod](resources/showcase.gif)
 
 # Console
 
