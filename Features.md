@@ -22,7 +22,7 @@ On activation, you leave your body in its place and become a phantom. In this st
 
 ### PlayerESP
 
-A box that reveals every player's position.
+A box that reveals every player's position along with their distance away from you.
 
 ### RectifyOrientation
 
