@@ -1,5 +1,3 @@
-Features consist of abilities and mods.
-
 ## Abilities
 
 ### Aimbot
