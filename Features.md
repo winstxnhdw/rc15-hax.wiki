@@ -118,7 +118,7 @@ A console is available to developers for debugging purposes. Type `help` in the 
 - `1` to decrease NoClip speed
 - `3` to increase NoClip speed
 - `F9` to toggle [NoClip](#NoClip)
-- `F10` to toggle [Phantom](#Phantom)
+- `F10` to toggle [Freecam](#Freecam)
 - `F11` to toggle [FakeCrosshair](#FakeCrosshair)
 - `Ctrl` hold to trigger [Aimbot](#Aimbot)
 - `Pause` to pause all cheats
