@@ -104,6 +104,11 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 ![Rail Cannon Mod](resources/showcase.gif)
 
+### TeslaMod
+
+- Disable Tesla Blade collisions
+- Tesla Blade still deals damage
+
 # Console
 
 A console is available to developers for debugging purposes. Type `help` in the console to see the list of commands.
