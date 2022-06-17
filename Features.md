@@ -40,10 +40,10 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 - Disable all camera shake
 
-## RoofSpawn
+## UndergroundSpawn
 
-- Spawn on top of the roof when you enter a match, out of sight from everyone
-- The bots are unable to detect you when you are on the roof
+- Spawn below the ground when you enter a match, out of sight from everyone
+- The bots are unable to detect you when you underground
 
 ## AerofoilMod
 
