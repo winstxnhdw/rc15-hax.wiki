@@ -12,11 +12,9 @@ Move anywhere and phase through walls. Non-kinematic rigid bodies will still det
 
 ![NoClip](resources/noclip.gif)
 
-## Phantom
+## Freecam
 
-On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
-
-![Phantom](resources/phantom.gif)
+On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, you return to your real position.
 
 ## PlayerESP
 
