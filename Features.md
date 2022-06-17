@@ -1,110 +1,110 @@
-## Abilities
+# Abilities
 
-### Aimbot
+## Aimbot
 
 Snaps the crosshair to the closest player's centre of mass on screen.
 
 ![Aimbot](resources/aimbot.gif)
 
-### NoClip
+## NoClip
 
 Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
 
 ![NoClip](resources/noclip.gif)
 
-### Phantom
+## Phantom
 
 On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, your real body teleports to your phantom's position.
 
 ![Phantom](resources/phantom.gif)
 
-### PlayerESP
+## PlayerESP
 
 A box that reveals every player's position along with their distance away from you.
 
-### RectifyOrientation
+## RectifyOrientation
 
 Instantly rectify your machine's orientation.
 
-### FakeCrosshair
+## FakeCrosshair
 
 A fake crosshair. Useful when using Plasma Cannons.
 
 ![Fake Crosshair](resources/fakecrosshair.gif)
 
-## Mods
+# Mods
 
-### NoFog
+## NoFog
 
 - Removes the infamous fog and increases the view distance
 
-### NoCameraShake
+## NoCameraShake
 
 - Disable all camera shake
 
-### RoofSpawn
+## RoofSpawn
 
 - Spawn on top of the roof when you enter a match, out of sight from everyone
 - The bots are unable to detect you when you are on the roof
 
-### AerofoilMod
+## AerofoilMod
 
 - Increased max carrying mass
 
-### JetMod
+## JetMod
 
 - Increases the force production of the jet
 
-### RotorMod
+## RotorMod
 
 - Remove drift acceleration
 - Increased max carrying mass.
 
-### WheelMod
+## WheelMod
 
 - Increased RPM
 - Increased ground friction
 - Larger steering angle
 - Improved braking capabilities
 
-### LegMod
+## LegMod
 
 - Remove leg mass
 - Improved walking speed
 - Improved turning speed
 
-### WeaponMod
+## WeaponMod
 
 - Removed inaccuracy
 - Removed recoil
 - No aim delay
 - 360° ROM
 
-### ProjectileMod
+## ProjectileMod
 
 - Improved projectile speed
 - Improved projectile range
 
-### SMGMod
+## SMGMod
 
 - Shoot all six SMGs at once
 
 ![SMG Mod](resources/smgmod.gif)
 
-### PlasmaMod
+## PlasmaMod
 
 - Use up to twelve plasma cannons at once
 - Improved projectile speed
 - Improved projectile range
 
-### RailMod
+## RailMod
 
 - Remove reload delay
 - Remove fire delay
 
 ![Rail Cannon Mod](resources/showcase.gif)
 
-### TeslaMod
+## TeslaMod
 
 - Disable Tesla Blade collisions
 - Tesla Blade still deals damage
