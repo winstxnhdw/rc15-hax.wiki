@@ -6,6 +6,10 @@ Snaps the crosshair to the closest player's centre of mass on screen.
 
 ![Aimbot](resources/aimbot.gif)
 
+## Voodoo
+
+The ultimate Robocraft cheat. No information for now because the game devs are watching.
+
 ## NoClip
 
 Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
