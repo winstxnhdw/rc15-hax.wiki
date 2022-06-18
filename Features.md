@@ -110,6 +110,7 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 - Disable Tesla Blade collisions
 - Tesla Blade still deals damage
+- Turn your existing Tesla Blades into a field that extends from your body
 
 # Console
 
@@ -121,6 +122,8 @@ A console is available to developers for debugging purposes. Type `help` in the 
 - `Backslash` to trigger [RectifyOrientation](#RectifyOrientation)
 - `1` to decrease NoClip speed
 - `3` to increase NoClip speed
+- `F5` to toggle/cycle through [TeslaField](#TeslaMod)
+- `F8` to toggle/cycle through [Voodoo](#Voodoo)
 - `F9` to toggle [NoClip](#NoClip)
 - `F10` to toggle [Freecam](#Freecam)
 - `F11` to toggle [FakeCrosshair](#FakeCrosshair)
