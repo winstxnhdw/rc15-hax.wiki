@@ -99,6 +99,7 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Improved projectile speed
 - Improved projectile range
 - Improved damage
+- Improved explosion radius
 
 ## RailMod
 
