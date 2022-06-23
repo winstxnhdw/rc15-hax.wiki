@@ -119,6 +119,7 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Disable Tesla Blade collisions
 - Tesla Blade still deals damage
 - Turn your existing Tesla Blades into a field that extends from your body
+- Improved damage
 
 # Console
 
