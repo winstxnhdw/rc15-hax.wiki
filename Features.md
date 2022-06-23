@@ -49,6 +49,17 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Spawn below the ground when you enter a match, out of sight from everyone
 - The bots are unable to detect you when you underground
 
+## PingMod
+
+- Automatically pings all enemies with no cooldown.
+- Manually ping with no cooldown.
+
+## EnemyRadarMod
+
+- Infinite range
+- No cooldown
+- Cannot be jammed
+
 ## AerofoilMod
 
 - Increased max carrying mass
