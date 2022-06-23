@@ -98,11 +98,19 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Use up to twelve plasma cannons at once
 - Improved projectile speed
 - Improved projectile range
+- Improved damage
 
 ## RailMod
 
 - Remove reload delay
 - Remove fire delay
+- Improved damage
+
+## Nanomod
+
+- Infinite range
+- Improved healing
+- Improved damage
 
 ![Rail Cannon Mod](resources/showcase.gif)
 
@@ -116,6 +124,15 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 A console is available to developers for debugging purposes. Type `help` in the console to see the list of commands.
 
+# Menu
+
+As more features are added to the cheat, there will soon be no remaining keys to use. The menu allows the user to toggle/modify low-priority features. The following features can be toggled via the menu.
+
+- [Stealth](#Stealth)
+- [PlayerESP](#PlayerESP)
+- [FakeCrosshair](#FakeCrosshair)
+- Unload the cheat permanently
+
 # Binds
 
 - `Backquote` to toggle the [Console](#Console)
@@ -123,13 +140,13 @@ A console is available to developers for debugging purposes. Type `help` in the 
 - `1` to decrease NoClip speed
 - `3` to increase NoClip speed
 - `F5` to toggle/cycle through [TeslaField](#TeslaMod)
-- `F8` to toggle/cycle through [Voodoo](#Voodoo)
+- `F6` [SECRET]
+- `F7` to toggle/cycle through [Voodoo](#Voodoo)
+- `F8` to toggle the [Menu](#Menu)
 - `F9` to toggle [NoClip](#NoClip)
 - `F10` to toggle [Freecam](#Freecam)
-- `F11` to toggle [FakeCrosshair](#FakeCrosshair)
 - `Ctrl` hold to trigger [Aimbot](#Aimbot)
 - `Pause` to pause all cheats
-- `End` to unload the cheat permanently
 
 # Settings
 
