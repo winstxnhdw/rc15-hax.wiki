@@ -1,8 +1,15 @@
 Welcome to the `rc15-hax` wiki!
 
-## Setup for Windows 11
+## Installation for Windows 11
 
-1. Install Docker [here](https://docs.docker.com/desktop/windows/install/)
-2. Start Robocraft
-3. Double click `launch.bat`
-4. Done!
+First, install Docker [here](https://docs.docker.com/desktop/windows/install/) and recursively clone this repository.
+
+```bash
+git clone --recursive https://github.com/winstxnhdw/rc15-hax.git
+```
+
+## Usage for Windows 11
+
+1. Start Robocraft
+2. Double click `launch.bat`
+3. Done!
