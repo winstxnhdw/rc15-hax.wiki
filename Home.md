@@ -11,5 +11,5 @@ git clone --recursive https://github.com/winstxnhdw/rc15-hax.git
 ## Usage for Windows 11
 
 1. Start Robocraft
-2. Double click `launch.bat`
+2. Double click `docker_launch.bat`
 3. Done!
