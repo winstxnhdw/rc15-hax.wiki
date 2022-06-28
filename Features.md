@@ -132,7 +132,7 @@ You don't actually self-destruct. Instead, you broadcast your death to the serve
 
 ![Rail Cannon Mod](resources/showcase.gif)
 
-### Nanomod
+### NanoMod
 
 - Infinite range
 - Improved healing
