@@ -1,110 +1,120 @@
-# Abilities
+## Abilities
 
-## Aimbot
+### Aimbot
 
 Snaps the crosshair to the closest player's centre of mass on screen.
 
 ![Aimbot](resources/aimbot.gif)
 
-## Voodoo
+### Voodoo
 
-The ultimate Robocraft cheat. No information for now because the game devs are watching.
+The ultimate Robocraft cheat. Summon any player/enemy/reactor to you. You may interact with them without anyone knowing.
 
-## NoClip
+![Voodoo](resources/voodoo.gif)
+
+### NoClip
 
 Move anywhere and phase through walls. Non-kinematic rigid bodies will still detect collisions against you.
 
 ![NoClip](resources/noclip.gif)
 
-## Freecam
+### NetworkDesync
+
+Stop registering incoming packets from the server. Your player state is permanently saved, and you will be able to continue killing players, even in server death. No one can see you.
+
+### Freecam
 
 On activation, you leave your body in its place and become a phantom. In this state, you can travel anywhere, phase through walls, while no one can see you. On deactivation, you return to your real position.
 
-## PlayerESP
+### PlayerESP
 
 A box that reveals every player's position along with their distance away from you.
 
-## RectifyOrientation
+### RectifyOrientation
 
 Instantly rectify your machine's orientation.
 
-## FakeCrosshair
+### FakeCrosshair
 
 A fake crosshair. Useful when using Plasma Cannons.
 
 ![Fake Crosshair](resources/fakecrosshair.gif)
 
-# Mods
+### SelfDestruct
 
-## NoFog
+You don't actually self-destruct. Instead, you broadcast your death to the server. If you are the last one standing, you can instantly end the game by losing. Useful for denying enemies of a kill.
+
+## Mods
+
+### NoFog
 
 - Removes the infamous fog and increases the view distance
 
-## NoCameraShake
+### NoCameraShake
 
 - Disable all camera shake
 
-## UndergroundSpawn
+### UndergroundSpawn
 
 - Spawn below the ground when you enter a match, out of sight from everyone
 - The bots are unable to detect you when you underground
 
-## PingMod
+### PingMod
 
 - Automatically pings all enemies with no cooldown.
 - Manually ping with no cooldown.
 
-## EnemyRadarMod
+### EnemyRadarMod
 
 - Infinite range
 - No cooldown
 - Cannot be jammed
 
-## AerofoilMod
+### AerofoilMod
 
 - Increased max carrying mass
 
-## JetMod
+### JetMod
 
 - Increases the force production of the jet
 
-## RotorMod
+### RotorMod
 
 - Remove drift acceleration
 - Increased max carrying mass.
 
-## WheelMod
+### WheelMod
 
 - Increased RPM
 - Increased ground friction
 - Larger steering angle
 - Improved braking capabilities
 
-## LegMod
+### LegMod
 
 - Remove leg mass
 - Improved walking speed
 - Improved turning speed
 
-## WeaponMod
+### WeaponMod
 
 - Removed inaccuracy
 - Removed recoil
 - No aim delay
 - 360° ROM
 
-## ProjectileMod
+### ProjectileMod
 
 - Improved projectile speed
 - Improved projectile range
 
-## SMGMod
+### SMGMod
 
 - Shoot all six SMGs at once
 
 ![SMG Mod](resources/smgmod.gif)
 
-## PlasmaMod
+### PlasmaMod
 
 - Use up to twelve plasma cannons at once
 - Improved projectile speed
@@ -112,56 +122,64 @@ A fake crosshair. Useful when using Plasma Cannons.
 - Improved damage
 - Improved explosion radius
 
-## RailMod
+![Plasma Mod](resources/plasmamod.gif)
+
+### RailMod
 
 - Remove reload delay
 - Remove fire delay
 - Improved damage
 
-## Nanomod
+![Rail Cannon Mod](resources/showcase.gif)
+
+### Nanomod
 
 - Infinite range
 - Improved healing
 - Improved damage
 
-![Rail Cannon Mod](resources/showcase.gif)
+![Nano Mod](resources/nanomod.gif)
 
-## TeslaMod
+### TeslaMod
 
 - Disable Tesla Blade collisions
 - Tesla Blade still deals damage
 - Turn your existing Tesla Blades into a field that extends from your body
 - Improved damage
 
-# Console
+![Tesla Mod](resources/teslamod.gif)
+
+## Console
 
 A console is available to developers for debugging purposes. Type `help` in the console to see the list of commands.
 
-# Menu
+## Menu
 
 As more features are added to the cheat, there will soon be no remaining keys to use. The menu allows the user to toggle/modify low-priority features. The following features can be toggled via the menu.
 
 - [Stealth](#Stealth)
 - [PlayerESP](#PlayerESP)
 - [FakeCrosshair](#FakeCrosshair)
+- [NetworkDesync](#NetworkDesync)
 - Unload the cheat permanently
 
-# Binds
+## Binds
 
 - `Backquote` to toggle the [Console](#Console)
 - `Backslash` to trigger [RectifyOrientation](#RectifyOrientation)
 - `1` to decrease NoClip speed
 - `3` to increase NoClip speed
 - `F5` to toggle/cycle through [TeslaField](#TeslaMod)
-- `F6` [SECRET]
+- `F6` to [HIDDEN]
 - `F7` to toggle/cycle through [Voodoo](#Voodoo)
 - `F8` to toggle the [Menu](#Menu)
 - `F9` to toggle [NoClip](#NoClip)
 - `F10` to toggle [Freecam](#Freecam)
+- `F12` to [SelfDestruct](#SelfDestruct)
 - `Ctrl` hold to trigger [Aimbot](#Aimbot)
 - `Pause` to pause all cheats
 
-# Settings
+## Settings
 
 Parameters can be adjusted in [HaxSettings](https://github.com/winstxnhdw/rc15-hax/blob/master/rc15-hax/Scripts/Main/HaxSettings.cs) but you will have to re-build the code with the `--dev` flag.
 
