@@ -165,19 +165,21 @@ As more features are added to the cheat, there will soon be no remaining keys to
 
 ## Binds
 
-- `Backquote` to toggle the [Console](#Console)
-- `Backslash` to trigger [RectifyOrientation](#RectifyOrientation)
-- `1` to decrease NoClip speed
-- `3` to increase NoClip speed
-- `F5` to toggle/cycle through [TeslaField](#TeslaMod)
-- `F6` to [HIDDEN]
-- `F7` to toggle/cycle through [Voodoo](#Voodoo)
-- `F8` to toggle the [Menu](#Menu)
-- `F9` to toggle [NoClip](#NoClip)
-- `F10` to toggle [Freecam](#Freecam)
-- `F12` to [SelfDestruct](#SelfDestruct)
-- `Ctrl` hold to trigger [Aimbot](#Aimbot)
-- `Pause` to pause all cheats
+| Action  | Shortcut |
+| ------- | -------- |
+| Toggle [Console](#Console) | ` |
+| [RectifyOrientation](#RectifyOrientation) | \ |
+| Increase [NoClip](#NoClip) Speed | 1 |
+| Decrease [NoClip](#NoClip) Speed | 2 |
+| Toggle/cycle through [TeslaField](#TeslaMod) | F5 |
+| [HIDDEN] | F6 |
+| Toggle/cycle through [Voodoo](#Voodoo) | F7 |
+| Toggle [Menu](#Menu) | F8 |
+| Toggle [NoClip](#NoClip) | F9 |
+| Toggle [Freecam](#Freecam) | F10 |
+| [SelfDestruct](#SelfDestruct) | F12 |
+| Trigger [Aimbot](#Aimbot) | Control |
+| Pause all cheats | Pause|
 
 ## Settings
 
