@@ -44,6 +44,10 @@ A fake crosshair. Useful when using Plasma Cannons.
 
 You don't actually self-destruct. Instead, you broadcast your death to the server. If you are the last one standing, you can instantly end the game by losing. Useful for denying enemies of a kill.
 
+### Stealth
+
+Someone's watching your screen? No worries! While toggled, Stealth allows you to pause all visual cheats while still maintaining your non-visual cheats.
+
 ## Mods
 
 ### NoFog
