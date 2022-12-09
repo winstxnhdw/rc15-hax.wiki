@@ -57,12 +57,12 @@ You don't actually self-destruct. Instead, you broadcast your death to the serve
 ### UndergroundSpawn
 
 - Spawn below the ground when you enter a match, out of sight from everyone
-- The bots are unable to detect you when you underground
+- The bots are unable to detect you when you are underground
 
 ### PingMod
 
-- Automatically pings all enemies with no cooldown.
-- Manually ping with no cooldown.
+- Automatically pings all enemies with no cooldown
+- Manually ping with no cooldown
 
 ### EnemyRadarMod
 
@@ -81,7 +81,7 @@ You don't actually self-destruct. Instead, you broadcast your death to the serve
 ### RotorMod
 
 - Remove drift acceleration
-- Increased max carrying mass.
+- Increased max carrying mass
 
 ### WheelMod
 
